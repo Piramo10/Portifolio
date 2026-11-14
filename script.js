@@ -32,10 +32,9 @@ const translations = {
     "projeto4-desc":
       "Aplicação full-stack para registro e acompanhamento do bem-estar emocional. Backend com Node.js/Express e frontend com JavaScript vanilla.",
     "projeto4-btn": "Ver Projeto",
-    "projeto5-title": "Gerenciador de Finanças",
+    "projeto5-title": "Finance AI",
     "projeto5-desc":
-      "Estou trabalhando neste projeto. Nele o Objetivo é ajudar a manter o controle das finanças pessoais. O usuário poderá cadastrar suas receitas e despesas, categorizá-las e visualizar gráficos de fluxo de caixa e saldo mensal, e tudo isso com uma integração de Inteligencia Artificial para ajudar o usuario. O backend será desenvolvido com Node.js e Express, utilizando um banco de dados MongoDB para armazenamento dos dados financeiros. O frontend será construído com JavaScript vanilla, proporcionando uma interface simples e intuitiva para facilitar o gerenciamento das finanças pessoais.",
-    "projeto5-soon": "Em breve disponível!",
+      "Aplicação full-stack de gerenciamento financeiro pessoal, desenvolvida em arquitetura monorepo com Turborepo. Possui autenticação segura com JWT e bcrypt, gerenciamento de contas, categorias e transações, além de um dashboard para acompanhamento de saldo, receitas, despesas e indicadores financeiros. O backend utiliza Fastify, TypeScript, Prisma e PostgreSQL, enquanto o frontend é desenvolvido com Next.js, React e Tailwind CSS.",
 
     // Sobre
     "sobre-title": "Sobre Mim",
@@ -127,10 +126,9 @@ const translations = {
     "projeto4-desc":
       "Aplicación full-stack para registro y seguimiento del bienestar emocional. Backend con Node.js/Express y frontend con JavaScript vanilla.",
     "projeto4-btn": "Ver Proyecto",
-    "projeto5-title": "Gestor de Finanzas",
+    "projeto5-title": "Finance AI",
     "projeto5-desc":
-      "Estoy trabajando en este proyecto. El objetivo es ayudar a mantener el control de las finanzas personales. El usuario podrá registrar sus ingresos y gastos, categorizarlos y visualizar gráficos de flujo de caja y saldo mensual, todo esto con una integración de Inteligencia Artificial para ayudar al usuario. El backend será desarrollado con Node.js y Express, utilizando una base de datos MongoDB para almacenar los datos financieros. El frontend será construido con JavaScript vanilla, proporcionando una interfaz simple e intuitiva para facilitar la gestión de las finanzas personales.",
-    "projeto5-soon": "¡Próximamente disponible!",
+      "Aplicación full-stack de gestión financiera personal, desarrollada con arquitectura monorepo y Turborepo. Incluye autenticación segura con JWT y bcrypt, gestión de cuentas, categorías y transacciones, además de un panel para consultar saldos, ingresos, gastos e indicadores financieros. El backend utiliza Fastify, TypeScript, Prisma y PostgreSQL, mientras que el frontend está desarrollado con Next.js, React y Tailwind CSS.",
 
     // Sobre
     "sobre-title": "Sobre Mí",
@@ -223,10 +221,9 @@ const translations = {
     "projeto4-desc":
       "Full-stack application for recording and tracking emotional well-being. Backend with Node.js/Express and frontend with vanilla JavaScript.",
     "projeto4-btn": "View Project",
-    "projeto5-title": "Finance Manager",
+    "projeto5-title": "Finance AI",
     "projeto5-desc":
-      "I'm working on this project. The goal is to help maintain control of personal finances. Users will be able to register their income and expenses, categorize them, and view cash flow and monthly balance charts, all with AI integration to help users. The backend will be developed with Node.js and Express, using a MongoDB database to store financial data. The frontend will be built with vanilla JavaScript, providing a simple and intuitive interface to facilitate personal financial management.",
-    "projeto5-soon": "Coming soon!",
+      "A full-stack personal finance management application built with a monorepo architecture using Turborepo. It features secure authentication with JWT and bcrypt, account, category, and transaction management, along with a dashboard for tracking balances, income, expenses, and financial metrics. The backend uses Fastify, TypeScript, Prisma, and PostgreSQL, while the frontend is built with Next.js, React, and Tailwind CSS.",
 
     // Sobre
     "sobre-title": "About Me",
