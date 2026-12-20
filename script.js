@@ -1,322 +1,72 @@
-// Traduções COMPLETAS
 const translations = {
   pt: {
-    // Navegação
-    logo: "Marcelo Piramo",
-    "nav-projetos": "Projetos",
-    "nav-sobre": "Sobre Mim",
-    "nav-cursos": "Cursos",
-    "nav-contato": "Contato",
-    "btn-curriculo": "Currículo",
-
-    // Hero
-    "hero-title": "Olá, eu sou <span>Marcelo Piramo</span>",
-    "hero-subtitle":
-      "Desenvolvedor Full-stack | Estudante de Engenharia de Software",
-
-    // Projetos
-    "projetos-title": "Projetos",
-    "projeto1-title": "Aplicação de Clima",
-    "projeto1-desc":
-      "Aplicação web que permite consultar a previsão do tempo de qualquer cidade. Interface simples e intuitiva, com busca dinâmica e dados atualizados.",
-    "projeto1-btn": "Ver Projeto",
-    "projeto2-title": "Gerador de Senhas",
-    "projeto2-desc":
-      "Gerador de senhas seguro, desenvolvido em HTML, CSS e JS. O usuário pode personalizar o tamanho e incluir letras, números e símbolos.",
-    "projeto2-btn": "Ver Projeto",
-    "projeto3-title": "Agenda Alviverde",
-    "projeto3-desc":
-      "Uma agenda simples para organizar compromissos e tarefas. Permite adicionar, editar e excluir eventos, com interface amigável e responsiva.",
-    "projeto3-btn": "Ver Projeto",
-    "projeto4-title": "Registro de Humor",
-    "projeto4-desc":
-      "Aplicação full-stack para registro e acompanhamento do bem-estar emocional. Backend com Node.js/Express e frontend com JavaScript vanilla.",
-    "projeto4-btn": "Ver Projeto",
-    "projeto5-title": "Finance AI",
-    "projeto5-desc":
-      "Aplicação full-stack de gerenciamento financeiro pessoal, desenvolvida em arquitetura monorepo com Turborepo. Possui autenticação segura com JWT e bcrypt, gerenciamento de contas, categorias e transações, além de um dashboard para acompanhamento de saldo, receitas, despesas e indicadores financeiros. O backend utiliza Fastify, TypeScript, Prisma e PostgreSQL, enquanto o frontend é desenvolvido com Next.js, React e Tailwind CSS.",
-
-    // Sobre
-    "sobre-title": "Sobre Mim",
-    "sobre-desc":
-      "Sou estudante de Engenharia de Software, apaixonado por tecnologia e inovação, com foco em transformar ideias em sistemas eficientes, seguros e escaláveis. Servi o Exército Brasileiro por um ano, experiência que fortaleceu minha disciplina, senso de responsabilidade e trabalho em equipe. Atuei também como auxiliar de backoffice na área de segurança documental, desenvolvendo atenção aos detalhes e comprometimento com processos críticos. Sou uma pessoa educada, inicialmente reservada, mas com boa capacidade de posicionamento e comunicação quando necessário. Atualmente, estudo linguagens modernas e boas práticas de desenvolvimento full-stack, sempre em busca de evolução contínua.",
-
-    // Cursos
-    "cursos-title": "Cursos e Certificados",
-    "cursos-subtitle": 'Clique em "Baixar Certificado" para salvar o PDF.',
-    "curso1-title": "Crie um site simples usando HTML, CSS e JavaScript",
-    "curso1-desc":
-      "Curso autoinstrucional (2 horas). Concluído em <strong>09/03/2025</strong>.",
-    "curso1-code": "Código: <code>A2CCC510-93E1-4C9F-9B09-4375E3EC35C1</code>",
-    "curso1-btn": "Baixar Certificado",
-    "curso2-title": "Projetos de Sistemas de TI",
-    "curso2-desc":
-      "Curso autoinstrucional (15 horas). Concluído em <strong>15/03/2025</strong>.",
-    "curso2-code": "Código: <code>6FC0AA1A-76D2-405C-8E3C-064B3572F858</code>",
-    "curso2-btn": "Baixar Certificado",
-    "curso3-title": "Fundamentos de TI: Hardware e Software",
-    "curso3-desc":
-      "Curso autoinstrucional (7 horas). Concluído em <strong>06/05/2025</strong>.",
-    "curso3-code": "Código: <code>0681D691-C9F7-458A-B345-275D1E88C307</code>",
-    "curso3-btn": "Baixar Certificado",
-    "curso4-title": "Análise de Dados PowerBI",
-    "curso4-desc":
-      "Curso autoinstrucional (4 horas). Concluído em <strong>26/01/2026</strong>.",
-    "curso4-code": "Código: <code>3A4B8C9D-1E2F-4A5B-6C7D-8E9F0A1B2C3D</code>",
-    "curso4-btn": "Baixar Certificado",
-    "curso5-title": "Programação Orientada a Objetos (POO)",
-    "curso5-desc":
-      "Curso autoinstrucional (5 horas). Concluído em <strong>05/02/2026</strong>.",
-    "curso5-code": "Código: <code>4B5C9D0E-2F3A-4B6C-7D8E-9F0A1B2C3D4E</code>",
-    "curso5-btn": "Baixar Certificado",
-    "curso6-title": "Word Avançado",
-    "curso6-desc":
-      "Curso autoinstrucional (8 horas). Concluído em <strong>28/02/2026</strong>.",
-    "curso6-code": "Código: <code>5C6D0E1F-3A4B-5C7D-8E9F-0A1B2C3D4E5F</code>",
-    "curso6-btn": "Baixar Certificado",
-    "curso7-title": "Excel Avançado",
-    "curso7-desc":
-      "Curso autoinstrucional (30 horas). Concluído em <strong>08/03/2026</strong>.",
-    "curso7-code": "Código: <code>6D7E0F1A-4B5C-6D8E-9F0A-1B2C3D4E5F6A</code>",
-    "curso7-btn": "Baixar Certificado",
-    "curso8-title": "Adiministrando Banco de Dados",
-    "curso8-desc":
-      "Curso autoinstrucional (15 horas). Concluído em <strong>08/03/2026</strong>.",
-    "curso8-code": "Código: <code>7E8F1A2B-5C6D-7E9F-0A1B-2C3D4E5F6A7B</code>",
-    "curso8-btn": "Baixar Certificado",
-
-    // Contato
-    "contato-title": "Contato",
-    "contato-desc":
-      "Gostou do meu trabalho? Entre em contato comigo para colaborações ou oportunidades.",
-
-    // Footer
-    "footer-text": "&copy; 2026 Marcelo Piramo | Todos os direitos reservados.",
+    navProjects: "Projetos", navAbout: "Sobre", navCertificates: "Certificados", navContact: "Contato", resume: "Baixar currículo",
+    availability: "Disponível para oportunidades", heroTitle: "Transformo ideias em <em>produtos digitais</em> úteis.", heroDescription: "Desenvolvedor full-stack e estudante de Engenharia de Software, focado em aplicações modernas, seguras e bem estruturadas.", heroCta: "Ver projetos", heroRole: "Full-stack developer", skillOne: "Aplicações web", skillTwo: "APIs e bancos", skillThree: "Experiência do usuário",
+    projectsKicker: "PORTFÓLIO SELECIONADO", projectsTitle: "Projetos que unem código e propósito.", projectsDescription: "Uma seleção de aplicações construídas para resolver problemas reais e praticar diferentes camadas do desenvolvimento.", financeDescription: "Gerenciador financeiro pessoal full-stack com autenticação JWT, dashboard de dados reais, transações, metas financeiras e gráficos mensais.", viewCode: "Ver repositório", viewProject: "Ver projeto", weatherTitle: "Aplicação de Clima", weatherDesc: "Consulta dinâmica da previsão do tempo de cidades, com interface simples e dados atualizados.", passwordTitle: "Gerador de Senhas", passwordDesc: "Gerador de senhas personalizáveis com opções de caracteres, números e símbolos.", moodTitle: "Registro de Humor", moodDesc: "Aplicação para registrar e acompanhar o bem-estar emocional, com front-end e API.",
+    aboutKicker: "SOBRE MIM", aboutTitle: "Disciplina para aprender. Curiosidade para construir.", aboutDescription: "Sou estudante de Engenharia de Software e desenvolvedor full-stack em formação. Gosto de transformar necessidades em sistemas claros, seguros e escaláveis. Minha experiência no Exército Brasileiro e em backoffice fortaleceu organização, responsabilidade e atenção aos detalhes.", metricOne: "Em evolução constante", metricTwo: "Certificados disponíveis", metricThree: "Idiomas no portfólio", stackTitle: "Tecnologias em estudo e prática",
+    certificatesKicker: "APRENDIZADO CONTÍNUO", certificatesTitle: "Cursos e certificados.", certificatesDescription: "Formações que complementam minha base técnica e reforçam o compromisso com evolução constante.", certOne: "Front-end: HTML, CSS e JavaScript", certTwo: "Projetos de Sistemas de TI", certThree: "Fundamentos de TI", certFour: "Análise de Dados com Power BI", certFive: "Programação Orientada a Objetos", certSix: "Word Avançado", certSeven: "Excel Avançado", certEight: "Administração de Banco de Dados",
+    contactKicker: "VAMOS CONVERSAR", contactTitle: "Tem uma oportunidade ou projeto em mente?", contactDescription: "Estou aberto a conexões, aprendizado e oportunidades para construir produtos relevantes.", sendEmail: "Enviar e-mail", rights: "Todos os direitos reservados."
   },
-
-  es: {
-    // Navegação
-    logo: "Marcelo Piramo",
-    "nav-projetos": "Proyectos",
-    "nav-sobre": "Sobre Mí",
-    "nav-cursos": "Cursos",
-    "nav-contato": "Contacto",
-    "btn-curriculo": "Currículum",
-
-    // Hero
-    "hero-title": "Hola, soy <span>Marcelo Piramo</span>",
-    "hero-subtitle":
-      "Desarrollador Full-stack | Estudiante de Ingeniería de Software",
-
-    // Projetos
-    "projetos-title": "Proyectos",
-    "projeto1-title": "Aplicación del Clima",
-    "projeto1-desc":
-      "Aplicación web que permite consultar el pronóstico del tiempo de cualquier ciudad. Interfaz simple e intuitiva, con búsqueda dinámica y datos actualizados.",
-    "projeto1-btn": "Ver Proyecto",
-    "projeto2-title": "Generador de Contraseñas",
-    "projeto2-desc":
-      "Generador de contraseñas seguro, desarrollado en HTML, CSS y JS. El usuario puede personalizar el tamaño e incluir letras, números y símbolos.",
-    "projeto2-btn": "Ver Proyecto",
-    "projeto3-title": "Agenda Alviverde",
-    "projeto3-desc":
-      "Una agenda simple para organizar citas y tareas. Permite agregar, editar y eliminar eventos, con interfaz amigable y responsiva.",
-    "projeto3-btn": "Ver Proyecto",
-    "projeto4-title": "Registro de Humor",
-    "projeto4-desc":
-      "Aplicación full-stack para registro y seguimiento del bienestar emocional. Backend con Node.js/Express y frontend con JavaScript vanilla.",
-    "projeto4-btn": "Ver Proyecto",
-    "projeto5-title": "Finance AI",
-    "projeto5-desc":
-      "Aplicación full-stack de gestión financiera personal, desarrollada con arquitectura monorepo y Turborepo. Incluye autenticación segura con JWT y bcrypt, gestión de cuentas, categorías y transacciones, además de un panel para consultar saldos, ingresos, gastos e indicadores financieros. El backend utiliza Fastify, TypeScript, Prisma y PostgreSQL, mientras que el frontend está desarrollado con Next.js, React y Tailwind CSS.",
-
-    // Sobre
-    "sobre-title": "Sobre Mí",
-    "sobre-desc":
-      "Soy estudiante de Ingeniería de Software, apasionado por la tecnología y la innovación, con enfoque en transformar ideas en sistemas eficientes, seguros y escalables. Serví en el Ejército Brasileño por un año, experiencia que fortaleció mi disciplina, sentido de responsabilidad y trabajo en equipo. También trabajé como auxiliar de backoffice en el área de seguridad documental, desarrollando atención al detalle y compromiso con procesos críticos. Soy una persona educada, inicialmente reservada, pero con buena capacidad de posicionamiento y comunicación cuando es necesario. Actualmente, estudio lenguajes modernos y buenas prácticas de desarrollo full-stack, siempre en busca de evolución continua.",
-
-    // Cursos
-    "cursos-title": "Cursos y Certificados",
-    "cursos-subtitle":
-      'Haga clic en "Descargar Certificado" para guardar el PDF.',
-    "curso1-title": "Crea un sitio web simple usando HTML, CSS y JavaScript",
-    "curso1-desc":
-      "Curso autoinstruccional (2 horas). Completado el <strong>09/03/2025</strong>.",
-    "curso1-code": "Código: <code>A2CCC510-93E1-4C9F-9B09-4375E3EC35C1</code>",
-    "curso1-btn": "Descargar Certificado",
-    "curso2-title": "Proyectos de Sistemas de TI",
-    "curso2-desc":
-      "Curso autoinstruccional (15 horas). Completado el <strong>15/03/2025</strong>.",
-    "curso2-code": "Código: <code>6FC0AA1A-76D2-405C-8E3C-064B3572F858</code>",
-    "curso2-btn": "Descargar Certificado",
-    "curso3-title": "Fundamentos de TI: Hardware y Software",
-    "curso3-desc":
-      "Curso autoinstruccional (7 horas). Completado el <strong>06/05/2025</strong>.",
-    "curso3-code": "Código: <code>0681D691-C9F7-458A-B345-275D1E88C307</code>",
-    "curso3-btn": "Descargar Certificado",
-    "curso4-title": "Análisis de Datos PowerBI",
-    "curso4-desc":
-      "Curso autoinstruccional (4 horas). Completado el <strong>26/01/2026</strong>.",
-    "curso4-code": "Código: <code>3A4B8C9D-1E2F-4A5B-6C7D-8E9F0A1B2C3D</code>",
-    "curso4-btn": "Descargar Certificado",
-    "curso5-title": "Programación Orientada a Objetos (POO)",
-    "curso5-desc":
-      "Curso autoinstruccional (5 horas). Completado el <strong>05/02/2026</strong>.",
-    "curso5-code": "Código: <code>4B5C9D0E-2F3A-4B6C-7D8E-9F0A1B2C3D4E</code>",
-    "curso5-btn": "Descargar Certificado",
-    "curso6-title": "Word Avanzado",
-    "curso6-desc":
-      "Curso autoinstruccional (8 horas). Completado el <strong>28/02/2026</strong>.",
-    "curso6-code": "Código: <code>5C6D0E1F-3A4B-5C7D-8E9F-0A1B2C3D4E5F</code>",
-    "curso6-btn": "Descargar Certificado",
-    "curso7-title": "Excel Avanzado",
-    "curso7-desc":
-      "Curso autoinstruccional (30 horas). Completado el <strong>08/03/2026</strong>.",
-    "curso7-code": "Código: <code>6D7E0F1A-4B5C-6D8E-9F0A-1B2C3D4E5F6A</code>",
-    "curso7-btn": "Descargar Certificado",
-    "curso8-title": "Administrando Base de Datos",
-    "curso8-desc":
-      "Curso autoinstruccional (15 horas). Completado el <strong>08/03/2026</strong>.",
-    "curso8-code": "Código: <code>7E8F1A2B-5C6D-7E9F-0A1B-2C3D4E5F6A7B</code>",
-    "curso8-btn": "Descargar Certificado",
-
-    // Contato
-    "contato-title": "Contacto",
-    "contato-desc":
-      "¿Te gustó mi trabajo? Ponte en contacto conmigo para colaboraciones u oportunidades.",
-
-    // Footer
-    "footer-text":
-      "&copy; 2026 Marcelo Piramo | Todos los derechos reservados.",
-  },
-
   en: {
-    // Navegação
-    logo: "Marcelo Piramo",
-    "nav-projetos": "Projects",
-    "nav-sobre": "About Me",
-    "nav-cursos": "Courses",
-    "nav-contato": "Contact",
-    "btn-curriculo": "Resume",
-
-    // Hero
-    "hero-title": "Hello, I'm <span>Marcelo Piramo</span>",
-    "hero-subtitle": "Full-stack Developer | Software Engineering Student",
-
-    // Projetos
-    "projetos-title": "Projects",
-    "projeto1-title": "Weather Application",
-    "projeto1-desc":
-      "Web application that allows checking the weather forecast for any city. Simple and intuitive interface, with dynamic search and updated data.",
-    "projeto1-btn": "View Project",
-    "projeto2-title": "Password Generator",
-    "projeto2-desc":
-      "Secure password generator, developed in HTML, CSS and JS. Users can customize the length and include letters, numbers and symbols.",
-    "projeto2-btn": "View Project",
-    "projeto3-title": "Alviverde Agenda",
-    "projeto3-desc":
-      "A simple agenda to organize appointments and tasks. Allows adding, editing and deleting events, with a friendly and responsive interface.",
-    "projeto3-btn": "View Project",
-    "projeto4-title": "Mood Tracker",
-    "projeto4-desc":
-      "Full-stack application for recording and tracking emotional well-being. Backend with Node.js/Express and frontend with vanilla JavaScript.",
-    "projeto4-btn": "View Project",
-    "projeto5-title": "Finance AI",
-    "projeto5-desc":
-      "A full-stack personal finance management application built with a monorepo architecture using Turborepo. It features secure authentication with JWT and bcrypt, account, category, and transaction management, along with a dashboard for tracking balances, income, expenses, and financial metrics. The backend uses Fastify, TypeScript, Prisma, and PostgreSQL, while the frontend is built with Next.js, React, and Tailwind CSS.",
-
-    // Sobre
-    "sobre-title": "About Me",
-    "sobre-desc":
-      "I am a Software Engineering student, passionate about technology and innovation, focused on transforming ideas into efficient, secure and scalable systems. I served in the Brazilian Army for a year, an experience that strengthened my discipline, sense of responsibility and teamwork. I also worked as a backoffice assistant in the document security area, developing attention to detail and commitment to critical processes. I am an educated person, initially reserved, but with good positioning and communication skills when necessary. I currently study modern languages and good full-stack development practices, always seeking continuous evolution.",
-
-    // Cursos
-    "cursos-title": "Courses and Certificates",
-    "cursos-subtitle": 'Click "Download Certificate" to save the PDF.',
-    "curso1-title": "Create a simple website using HTML, CSS and JavaScript",
-    "curso1-desc":
-      "Self-instructional course (2 hours). Completed on <strong>09/03/2025</strong>.",
-    "curso1-code": "Code: <code>A2CCC510-93E1-4C9F-9B09-4375E3EC35C1</code>",
-    "curso1-btn": "Download Certificate",
-    "curso2-title": "IT Systems Projects",
-    "curso2-desc":
-      "Self-instructional course (15 hours). Completed on <strong>15/03/2025</strong>.",
-    "curso2-code": "Code: <code>6FC0AA1A-76D2-405C-8E3C-064B3572F858</code>",
-    "curso2-btn": "Download Certificate",
-    "curso3-title": "IT Fundamentals: Hardware and Software",
-    "curso3-desc":
-      "Self-instructional course (7 hours). Completed on <strong>06/05/2025</strong>.",
-    "curso3-code": "Code: <code>0681D691-C9F7-458A-B345-275D1E88C307</code>",
-    "curso3-btn": "Download Certificate",
-    "curso4-title": "PowerBI Data Analysis",
-    "curso4-desc":
-      "Self-instructional course (4 hours). Completed on <strong>26/01/2026</strong>.",
-    "curso4-code": "Code: <code>3A4B8C9D-1E2F-4A5B-6C7D-8E9F0A1B2C3D</code>",
-    "curso4-btn": "Download Certificate",
-    "curso5-title": "Object-Oriented Programming (OOP)",
-    "curso5-desc":
-      "Self-instructional course (5 hours). Completed on <strong>05/02/2026</strong>.",
-    "curso5-code": "Code: <code>4B5C9D0E-2F3A-4B6C-7D8E-9F0A1B2C3D4E</code>",
-    "curso5-btn": "Download Certificate",
-    "curso6-title": "Advanced Word",
-    "curso6-desc":
-      "Self-instructional course (8 hours). Completed on <strong>28/02/2026</strong>.",
-    "curso6-code": "Code: <code>5C6D0E1F-3A4B-5C7D-8E9F-0A1B2C3D4E5F</code>",
-    "curso6-btn": "Download Certificate",
-    "curso7-title": "Advanced Excel",
-    "curso7-desc":
-      "Self-instructional course (30 hours). Completed on <strong>08/03/2026</strong>.",
-    "curso7-code": "Code: <code>6D7E0F1A-4B5C-6D8E-9F0A-1B2C3D4E5F6A</code>",
-    "curso7-btn": "Download Certificate",
-    "curso8-title": "Database Administration",
-    "curso8-desc":
-      "Self-instructional course (15 hours). Completed on <strong>08/03/2026</strong>.",
-    "curso8-code": "Code: <code>7E8F1A2B-5C6D-7E9F-0A1B-2C3D4E5F6A7B</code>",
-    "curso8-btn": "Download Certificate",
-
-    // Contato
-    "contato-title": "Contact",
-    "contato-desc":
-      "Liked my work? Get in touch with me for collaborations or opportunities.",
-
-    // Footer
-    "footer-text": "&copy; 2026 Marcelo Piramo | All rights reserved.",
+    navProjects: "Projects", navAbout: "About", navCertificates: "Certificates", navContact: "Contact", resume: "Download résumé",
+    availability: "Available for opportunities", heroTitle: "I turn ideas into useful <em>digital products</em>.", heroDescription: "Full-stack developer and Software Engineering student focused on modern, secure and well-structured applications.", heroCta: "View projects", heroRole: "Full-stack developer", skillOne: "Web applications", skillTwo: "APIs & databases", skillThree: "User experience",
+    projectsKicker: "SELECTED WORK", projectsTitle: "Projects where code meets purpose.", projectsDescription: "A selection of applications built to solve real problems and explore different layers of software development.", financeDescription: "Full-stack personal finance manager with JWT authentication, real-data dashboard, transactions, financial goals and monthly charts.", viewCode: "View repository", viewProject: "View project", weatherTitle: "Weather Application", weatherDesc: "Dynamic weather forecast lookup for cities, with a simple interface and updated data.", passwordTitle: "Password Generator", passwordDesc: "Customizable password generator with character, number and symbol options.", moodTitle: "Mood Tracker", moodDesc: "Application to record and track emotional well-being, with front-end and API.",
+    aboutKicker: "ABOUT ME", aboutTitle: "Discipline to learn. Curiosity to build.", aboutDescription: "I am a Software Engineering student and an aspiring full-stack developer. I enjoy turning needs into clear, secure and scalable systems. My experience in the Brazilian Army and back-office work strengthened my organization, responsibility and attention to detail.", metricOne: "Constantly evolving", metricTwo: "Certificates available", metricThree: "Portfolio languages", stackTitle: "Technologies under study and in practice",
+    certificatesKicker: "CONTINUOUS LEARNING", certificatesTitle: "Courses and certificates.", certificatesDescription: "Training that complements my technical foundation and reinforces my commitment to continuous growth.", certOne: "Front-end: HTML, CSS and JavaScript", certTwo: "IT Systems Projects", certThree: "IT Fundamentals", certFour: "Data Analysis with Power BI", certFive: "Object-Oriented Programming", certSix: "Advanced Word", certSeven: "Advanced Excel", certEight: "Database Administration",
+    contactKicker: "LET'S TALK", contactTitle: "Have an opportunity or project in mind?", contactDescription: "I am open to connections, learning and opportunities to build meaningful products.", sendEmail: "Send email", rights: "All rights reserved."
   },
+  es: {
+    navProjects: "Proyectos", navAbout: "Sobre mí", navCertificates: "Certificados", navContact: "Contacto", resume: "Descargar currículum",
+    availability: "Disponible para oportunidades", heroTitle: "Transformo ideas en <em>productos digitales</em> útiles.", heroDescription: "Desarrollador full-stack y estudiante de Ingeniería de Software, enfocado en aplicaciones modernas, seguras y bien estructuradas.", heroCta: "Ver proyectos", heroRole: "Desarrollador full-stack", skillOne: "Aplicaciones web", skillTwo: "APIs y bases de datos", skillThree: "Experiencia de usuario",
+    projectsKicker: "PORTAFOLIO SELECCIONADO", projectsTitle: "Proyectos donde el código encuentra propósito.", projectsDescription: "Una selección de aplicaciones creadas para resolver problemas reales y practicar distintas capas del desarrollo.", financeDescription: "Gestor financiero personal full-stack con autenticación JWT, panel de datos reales, transacciones, metas financieras y gráficos mensuales.", viewCode: "Ver repositorio", viewProject: "Ver proyecto", weatherTitle: "Aplicación del Clima", weatherDesc: "Consulta dinámica del pronóstico de ciudades, con una interfaz simple y datos actualizados.", passwordTitle: "Generador de Contraseñas", passwordDesc: "Generador de contraseñas personalizables con caracteres, números y símbolos.", moodTitle: "Registro de Humor", moodDesc: "Aplicación para registrar y acompañar el bienestar emocional, con front-end y API.",
+    aboutKicker: "SOBRE MÍ", aboutTitle: "Disciplina para aprender. Curiosidad para construir.", aboutDescription: "Soy estudiante de Ingeniería de Software y desarrollador full-stack en formación. Me gusta transformar necesidades en sistemas claros, seguros y escalables. Mi experiencia en el Ejército Brasileño y en backoffice fortaleció mi organización, responsabilidad y atención al detalle.", metricOne: "En evolución constante", metricTwo: "Certificados disponibles", metricThree: "Idiomas en el portafolio", stackTitle: "Tecnologías en estudio y práctica",
+    certificatesKicker: "APRENDIZAJE CONTINUO", certificatesTitle: "Cursos y certificados.", certificatesDescription: "Formaciones que complementan mi base técnica y refuerzan el compromiso con la evolución constante.", certOne: "Front-end: HTML, CSS y JavaScript", certTwo: "Proyectos de Sistemas de TI", certThree: "Fundamentos de TI", certFour: "Análisis de Datos con Power BI", certFive: "Programación Orientada a Objetos", certSix: "Word Avanzado", certSeven: "Excel Avanzado", certEight: "Administración de Bases de Datos",
+    contactKicker: "HABLEMOS", contactTitle: "¿Tienes una oportunidad o proyecto en mente?", contactDescription: "Estoy abierto a conexiones, aprendizaje y oportunidades para construir productos relevantes.", sendEmail: "Enviar correo", rights: "Todos los derechos reservados."
+  }
 };
 
-// Função para atualizar elementos
-function updateElements(lang) {
-  const elements = translations[lang];
-  let updatedCount = 0;
+function setLanguage(language) {
+  const dictionary = translations[language] || translations.pt;
+  document.documentElement.lang = language === "pt" ? "pt-BR" : language;
+  document.querySelectorAll("[data-i18n], [data-i18n-html]").forEach((element) => {
+    const key = element.dataset.i18n || element.dataset.i18nHtml;
+    if (!dictionary[key]) return;
+    if (element.dataset.i18nHtml) element.innerHTML = dictionary[key];
+    else element.textContent = dictionary[key];
+  });
+  localStorage.setItem("portfolio-language", language);
+}
 
-  for (let id in elements) {
-    const element = document.getElementById(id);
-    if (element) {
-      element.innerHTML = elements[id];
-      updatedCount++;
+const languageSelector = document.getElementById("language-selector");
+const savedLanguage = localStorage.getItem("portfolio-language") || "pt";
+languageSelector.value = savedLanguage;
+setLanguage(savedLanguage);
+languageSelector.addEventListener("change", (event) => setLanguage(event.target.value));
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+const menuToggle = document.querySelector(".menu-toggle");
+const navContent = document.querySelector(".nav-content");
+menuToggle.addEventListener("click", () => {
+  const isOpen = navContent.classList.toggle("open");
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+  menuToggle.setAttribute("aria-label", isOpen ? "Fechar menu" : "Abrir menu");
+});
+
+document.querySelectorAll(".nav-content a").forEach((link) => {
+  link.addEventListener("click", () => {
+    navContent.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+  });
+});
+
+const observer = new IntersectionObserver(
+  (entries) => entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("is-visible");
+      observer.unobserve(entry.target);
     }
-  }
-
-  console.log(`Idioma ${lang}: ${updatedCount} elementos atualizados`);
-}
-
-// Função para inicializar
-function initLanguage() {
-  const selector = document.getElementById("language-selector");
-  if (selector) {
-    // Sempre começa com português
-    updateElements("pt");
-    selector.value = "pt";
-
-    selector.addEventListener("change", function () {
-      updateElements(this.value);
-    });
-  }
-}
-
-// Inicializa quando a página carregar
-if (document.readyState === "loading") {
-  document.addEventListener("DOMContentLoaded", initLanguage);
-} else {
-  initLanguage();
-}
+  }),
+  { threshold: 0.12 },
+);
+document.querySelectorAll(".reveal").forEach((element) => observer.observe(element));
